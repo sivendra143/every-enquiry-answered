@@ -516,7 +516,7 @@ footer .f-big{max-width:100%;overflow-wrap:break-word}
   #fab{bottom:calc(20px + env(safe-area-inset-bottom))}
 }
 </style>
-<button id="fabPill" type="button">👋 Hi! Ask me about flats, prices, videos…<small>Telugu or English · replies instantly</small></button>
+<button id="fabPill" type="button">Hi! Ask me about flats, prices, videos…<small>Telugu or English · replies instantly</small></button>
 <button id="fab" type="button" aria-label="Open chat"><span class="ping"></span><svg width="27" height="27" viewBox="0 0 24 24" fill="none"><path d="M21 12a8 8 0 0 1-8 8c-1.3 0-2.6-.3-3.7-.9L4 20l1-4.9A8 8 0 1 1 21 12z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 <div id="chatPanel" role="dialog" aria-label="AI assistant chat">
   <button class="cx" type="button" aria-label="Close chat">✕</button>
@@ -545,14 +545,14 @@ const T = {
   en: {
     status:"Demo assistant · English / తెలుగు",
     placeholder:"Type a message…",
-    welcome:"Namaste! 🙏 I'm the Real Estate Demo AI assistant.\nLooking for a home in Visakhapatnam? Ask me about flats, plots, prices, loans, approvals or a free site visit - any time, day or night.",
-    chips:["2 BHK flats","3 BHK flats","VUDA plots","💰 Loan & EMI","📖 Brochure","Book a site visit"],
+    welcome:"Namaste! I'm the Real Estate Demo AI assistant.\nLooking for a home in Visakhapatnam? Ask me about flats, plots, prices, loans, approvals or a free site visit - any time, day or night.",
+    chips:["2 BHK flats","3 BHK flats","VUDA plots","Loan & EMI","Brochure","Book a site visit"],
     price:"Price", from:"onwards",
     photos:"Photos", interested:"I'm interested",
-    leadName:"Great choice! 🎉 To arrange your free site visit, may I have your name?",
+    leadName:"Great choice! To arrange your free site visit, may I have your name?",
     leadPhone:n=>`Thanks ${n}! What is your mobile number? Our sales person will call you on this number.`,
     phoneBad:"That doesn't look like a 10-digit mobile number. Please type it again.",
-    leadBudget:"Noted 👍 What budget should I keep in mind?",
+    leadBudget:"Noted What budget should I keep in mind?",
     budgets:["₹40–60 L","₹60–90 L","₹90 L +"],
     leadWhen:"Last step - when would you like to visit the site?",
     times:["Tomorrow morning","Tomorrow evening","This Sunday","Just call me first"],
@@ -560,7 +560,7 @@ const T = {
     leadTitle:"Sales-ready enquiry summary",
     leadSub:"Demo preview - not sent",
     waTitle:"Sales handoff preview",
-    waBody:l=>`🔔 New buyer lead\nName: ${l.name}\nPhone: ${l.phone}\nInterest: ${l.interest}\nBudget: ${l.budget}\nVisit: ${l.when}\nSource: AI assistant (web)`,
+    waBody:l=>`New buyer lead\nName: ${l.name}\nPhone: ${l.phone}\nInterest: ${l.interest}\nBudget: ${l.budget}\nVisit: ${l.when}\nSource: AI assistant (web)`,
     anything:"Here's what I can help with - tap one, or just type your question:",
     reAskName:"Meanwhile - may I have your name?",
     reAskPhone:"And your mobile number, when you're ready?",
@@ -573,14 +573,14 @@ const T = {
   te: {
     status:"డెమో అసిస్టెంట్ · తెలుగు / English",
     placeholder:"ఇక్కడ టైప్ చేయండి…",
-    welcome:"నమస్కారం! 🙏 నేను రియల్ ఎస్టేట్ డెమో AI అసిస్టెంట్‌ని.\nవిశాఖపట్నంలో ఇల్లు వెతుకుతున్నారా? ఫ్లాట్లు, ప్లాట్లు, ధరలు లేదా ఉచిత సైట్ విజిట్ గురించి అడగండి - పగలు లేదా రాత్రి, ఎప్పుడైనా.",
-    chips:["2 BHK ఫ్లాట్లు","3 BHK ఫ్లాట్లు","VUDA ప్లాట్లు","💰 లోన్ & EMI","📖 బ్రోచర్","సైట్ విజిట్ బుక్ చేయండి"],
+    welcome:"నమస్కారం! నేను రియల్ ఎస్టేట్ డెమో AI అసిస్టెంట్‌ని.\nవిశాఖపట్నంలో ఇల్లు వెతుకుతున్నారా? ఫ్లాట్లు, ప్లాట్లు, ధరలు లేదా ఉచిత సైట్ విజిట్ గురించి అడగండి - పగలు లేదా రాత్రి, ఎప్పుడైనా.",
+    chips:["2 BHK ఫ్లాట్లు","3 BHK ఫ్లాట్లు","VUDA ప్లాట్లు","లోన్ & EMI","బ్రోచర్","సైట్ విజిట్ బుక్ చేయండి"],
     price:"ధర", from:"నుండి",
     photos:"ఫోటోలు", interested:"నాకు ఇష్టం",
-    leadName:"మంచి ఎంపిక! 🎉 మీ ఉచిత సైట్ విజిట్ ఏర్పాటు చేయడానికి, మీ పేరు చెప్పగలరా?",
+    leadName:"మంచి ఎంపిక! మీ ఉచిత సైట్ విజిట్ ఏర్పాటు చేయడానికి, మీ పేరు చెప్పగలరా?",
     leadPhone:n=>`ధన్యవాదాలు ${n}! మీ మొబైల్ నంబర్ ఏమిటి? మా సేల్స్ వ్యక్తి ఈ నంబర్‌కే కాల్ చేస్తారు.`,
     phoneBad:"ఇది 10 అంకెల మొబైల్ నంబర్‌లా లేదు. దయచేసి మళ్లీ టైప్ చేయండి.",
-    leadBudget:"నోట్ చేసాను 👍 మీ బడ్జెట్ ఎంత పరిధిలో ఉంటుంది?",
+    leadBudget:"నోట్ చేసాను మీ బడ్జెట్ ఎంత పరిధిలో ఉంటుంది?",
     budgets:["₹40–60 లక్షలు","₹60–90 లక్షలు","₹90 లక్షలు +"],
     leadWhen:"చివరి అడుగు - సైట్ ఎప్పుడు చూడాలనుకుంటున్నారు?",
     times:["రేపు ఉదయం","రేపు సాయంత్రం","ఈ ఆదివారం","ముందు కాల్ చేయండి"],
@@ -588,7 +588,7 @@ const T = {
     leadTitle:"సేల్స్ కోసం వివరాల సారాంశం",
     leadSub:"డెమో ప్రివ్యూ - పంపబడలేదు",
     waTitle:"సేల్స్ వ్యక్తికి WhatsApp",
-    waBody:l=>`🔔 కొత్త కొనుగోలుదారు లీడ్\nపేరు: ${l.name}\nఫోన్: ${l.phone}\nఆసక్తి: ${l.interest}\nబడ్జెట్: ${l.budget}\nవిజిట్: ${l.when}\nమూలం: AI అసిస్టెంట్ (వెబ్)`,
+    waBody:l=>`కొత్త కొనుగోలుదారు లీడ్\nపేరు: ${l.name}\nఫోన్: ${l.phone}\nఆసక్తి: ${l.interest}\nబడ్జెట్: ${l.budget}\nవిజిట్: ${l.when}\nమూలం: AI అసిస్టెంట్ (వెబ్)`,
     anything:"ఇవాంటివి అడగవచ్చు - ఒకటి టాప్ చేయండి లేదా మీ ప్రశ్న టైప్ చేయండి:",
     reAskName:"అయితే - మీ పేరు చెప్పగలరా?",
     reAskPhone:"మరి మీ మొబైల్ నంబర్ చెప్పగలరా?",
@@ -762,7 +762,7 @@ function propCard(p){
     <div class="art"><img src="${MAIN_IMG[p.art]}" alt="${p.name}" loading="lazy"><span class="tag">${p.tag[lang]}</span></div>
     <div class="pbody">
       <h3>${p.name}</h3>
-      <div class="loc">📍 ${p.loc}</div>
+      <div class="loc">${p.loc}</div>
       <div class="price">${p.price} <small>${t().from}</small></div>
       <div class="facts">${p.facts[lang].map(f=>`<span>${f}</span>`).join('')}</div>
       <div class="pactions">
@@ -857,10 +857,10 @@ function understand(raw){
 function topicChips(){
   const te = lang==='te';
   chips([
-    {label: te?'🎬 వీడియో':'🎬 Video', fn:()=>{ userEcho(te?'వీడియో చూపించు':'Show video'); showVideo(currentProject); }},
-    {label: te?'🖼 ఫోటోలు':'🖼 Photos', fn:()=>{ userEcho(te?'ఫోటోలు చూపించు':'Show photos'); showPhotos(currentProject); }},
-    {label: te?'📐 ఫ్లోర్ ప్లాన్':'📐 Floor plan', fn:()=>{ userEcho(te?'ఫ్లోర్ ప్లాన్':'Floor plan'); showFloorPlan(currentProject); }},
-    {label: te?'📅 సైట్ విజిట్':'📅 Site visit', fn:()=>{ userEcho(te?'సైట్ విజిట్ బుక్ చేయండి':'Book a site visit'); startVisit(); }},
+    {label: te?'వీడియో':'Video', fn:()=>{ userEcho(te?'వీడియో చూపించు':'Show video'); showVideo(currentProject); }},
+    {label: te?'ఫోటోలు':'Photos', fn:()=>{ userEcho(te?'ఫోటోలు చూపించు':'Show photos'); showPhotos(currentProject); }},
+    {label: te?'ఫ్లోర్ ప్లాన్':'Floor plan', fn:()=>{ userEcho(te?'ఫ్లోర్ ప్లాన్':'Floor plan'); showFloorPlan(currentProject); }},
+    {label: te?'సైట్ విజిట్':'Site visit', fn:()=>{ userEcho(te?'సైట్ విజిట్ బుక్ చేయండి':'Book a site visit'); startVisit(); }},
   ]);
 }
 async function respond(raw){
@@ -883,7 +883,7 @@ async function respond(raw){
     }
     case 'loc': {
       const p = currentProject, x = EXTRA[p.id];
-      await say("📍 " + p.name + " - " + p.loc + ".\n" + x.drive[lang]);
+      await say("" + p.name + " - " + p.loc + ".\n" + x.drive[lang]);
       topicChips(); break;
     }
     case 'size': {
@@ -916,18 +916,18 @@ async function respond(raw){
     }
     case 'brochure': {
       await say(te
-        ? "ఇదిగోండి మా బ్రోచర్ 📖 - అన్ని ప్రాజెక్ట్లు, ఫ్లోర్ ప్లాన్లు, ప్రైస్ షీట్, లోన్ వివరాలు. పేజీలు తిప్పడానికి స్వైప్ చేయండి, PDF డౌన్‌లోడ్ కూడా ఉంది."
-        : "Here is our brochure 📖 - all projects, floor plans, price sheet and loan details. Swipe to turn the pages; you can also download it as a PDF.");
+        ? "ఇదిగోండి మా బ్రోచర్ - అన్ని ప్రాజెక్ట్లు, ఫ్లోర్ ప్లాన్లు, ప్రైస్ షీట్, లోన్ వివరాలు. పేజీలు తిప్పడానికి స్వైప్ చేయండి, PDF డౌన్‌లోడ్ కూడా ఉంది."
+        : "Here is our brochure - all projects, floor plans, price sheet and loan details. Swipe to turn the pages; you can also download it as a PDF.");
       const b = document.createElement('div'); b.className='vcard';
-      b.innerHTML = `<img src="https://images.pexels.com/photos/30781823/pexels-photo-30781823.jpeg?auto=compress&cs=tinysrgb&w=800" alt="brochure" loading="lazy"><span class="play">📖</span><b>${te?'బ్రోచర్ తెరవండి':'Open the brochure'} · PDF</b>`;
+      b.innerHTML = `<img src="https://images.pexels.com/photos/30781823/pexels-photo-30781823.jpeg?auto=compress&cs=tinysrgb&w=800" alt="brochure" loading="lazy"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><b>${te?'బ్రోచర్ తెరవండి':'Open the brochure'} · PDF</b>`;
       b.onclick = ()=>window.open('brochure.html','_blank');
       addNode(b);
       topicChips(); break;
     }
     case 'contact': {
       await say(te
-        ? "📞 సేల్స్ టీమ్: +91 90000 12345 (డెమో)\n✉️ sales@realestatedemo.example\n📍 ఆఫీస్: మాధురవాడ, విశాఖపట్నం\nడెమో సంప్రదింపు వివరాలు మాత్రమే - నిజమైన కాల్స్ చేయబడవు."
-        : "📞 Sales team: +91 90000 12345 (demo)\n✉️ sales@realestatedemo.example\n📍 Office: Madhurawada, Visakhapatnam\nSample contact details only. Try the site-visit flow to preview a sales-ready enquiry. No real calls are made.");
+        ? "సేల్స్ టీమ్: +91 90000 12345 (డెమో)\nsales@realestatedemo.example\nఆఫీస్: మాధురవాడ, విశాఖపట్నం\nడెమో సంప్రదింపు వివరాలు మాత్రమే - నిజమైన కాల్స్ చేయబడవు."
+        : "Sales team: +91 90000 12345 (demo)\nsales@realestatedemo.example\nOffice: Madhurawada, Visakhapatnam\nSample contact details only. Try the site-visit flow to preview a sales-ready enquiry. No real calls are made.");
       topicChips(); break;
     }
     case 'visit': startVisit(); break;
@@ -941,7 +941,7 @@ async function respond(raw){
     case 'hi':
       await say(t().welcome); mainChips(); break;
     case 'thanks':
-      await say(te ? "మీకు సహాయం చేయడం ఆనందంగా ఉంది! 🙏 మరేదైనా అడగండి." : "Happy to help! 🙏 Ask me anything else.");
+      await say(te ? "మీకు సహాయం చేయడం ఆనందంగా ఉంది! మరేదైనా అడగండి." : "Happy to help! Ask me anything else.");
       topicChips(); break;
     case 'all': showAll(); break;
     default: {
@@ -953,8 +953,8 @@ async function respond(raw){
 async function showVideo(p){
   const te = lang==='te';
   await say(te
-    ? `${p.name} స్యాంపుల్ ఫ్లాట్ వాక్‌త్రూ వీడియో ఇదిగోండి. ప్లే చేయడానికి టాప్ చేయండి 🎬`
-    : `Here is the walkthrough video of the ${p.name} sample flat. Tap to play 🎬`);
+    ? `${p.name} స్యాంపుల్ ఫ్లాట్ వాక్‌త్రూ వీడియో ఇదిగోండి. ప్లే చేయడానికి టాప్ చేయండి`
+    : `Here is the walkthrough video of the ${p.name} sample flat. Tap to play`);
   const w = document.createElement('div'); w.className='vcard';
   w.innerHTML = `<img src="${VIDEO.poster}" alt="walkthrough video" loading="lazy"><span class="play">▶</span><b>${te?'వాక్‌త్రూ వీడియో':'Walkthrough video'} · 3:56</b>`;
   w.onclick = ()=>openVideo();
