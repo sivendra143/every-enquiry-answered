@@ -168,6 +168,7 @@ footer{background:var(--cream);color:var(--ink);min-height:100svh;display:flex;f
   #hero .hctas{bottom:auto;top:52%}
   .f-cols{grid-template-columns:repeat(2,1fr)}
 }
+#site .site-canvas{width:100%;height:100%;display:block;object-fit:cover}
 </style>
 </head>
 <body>
@@ -243,9 +244,7 @@ footer{background:var(--cream);color:var(--ink);min-height:100svh;display:flex;f
     <div class="prompt lbl" id="sPrompt">Scroll to explore</div>
     <div class="vwrap" id="vWrap">
       <div class="vbox">
-        <video id="siteVideo" muted playsinline preload="auto" poster="https://images.pexels.com/videos/19195472/aerial-video-aerial-view-apartment-buildings-decathlon-19195472.jpeg">
-          <source src="https://videos.pexels.com/video-files/19195472/19195472-hd_1920_1080_30fps.mp4" type="video/mp4">
-        </video>
+        <canvas id="siteVideo" class="site-canvas" aria-label="Aerial approach to the site, driven by the scroll"></canvas>
         <div class="vlab"><span class="lbl">Structure</span><span class="lbl">Aerial view</span></div>
         <div class="vstep serif" id="vStep">The site, from above.</div>
         <div class="vcount" id="vCount">01 / 03</div>
@@ -539,6 +538,7 @@ footer .f-big{max-width:100%;overflow-wrap:break-word}
 </div>
 
 <div id="zoom" role="dialog" aria-label="Media viewer"><button class="x" type="button" aria-label="Close">&#10005;</button><img alt=""><video controls playsinline preload="none" style="display:none"></video><div class="cap"></div></div>
+<script src="scrollcam.js"></script>
 <script>
 /* ============================== content ============================== */
 const T = {
@@ -1153,7 +1153,7 @@ function addDivider(txt){ const d=document.createElement('div'); d.className='di
   document.getElementById('aPrev').onclick=function(){aShow(ai-1)}; document.getElementById('aNext').onclick=function(){aShow(ai+1)};
 
   var mq1=document.getElementById('mq1'), mq2=document.getElementById('mq2'), vWrap=document.getElementById('vWrap'),
-      vid=document.getElementById('siteVideo'), vStep=document.getElementById('vStep'),
+      siteSeq=(window.ScrollCam?ScrollCam.seq(document.getElementById('siteVideo'),'frames/site/manifest.json',{zoom:1.02}):null), vStep=document.getElementById('vStep'),
       vCount=document.getElementById('vCount'), vRail=document.getElementById('vRail'), sPrompt=document.getElementById('sPrompt');
   var steps=['The site, from above.','Flyover &amp; IT park, minutes away.','Ten minutes to the beach.'];
   var curStep=-1;
@@ -1214,9 +1214,8 @@ function addDivider(txt){ const d=document.createElement('div'); d.className='di
     var vp=Math.max(0,Math.min(1,(sp-0.24)/0.16)); // video in
     vWrap.style.opacity=String(vp);
     vWrap.style.transform='scale('+(0.82+vp*0.18)+')';
-    if(vp>0.5){ if(vid.paused && vid.readyState<2) vid.load(); }
     var scrub=Math.max(0,Math.min(1,(sp-0.34)/0.6));
-    if(vid.duration && vp>0){ var t=scrub*vid.duration; if(Math.abs(vid.currentTime-t)>0.08) vid.currentTime=t; }
+    if(siteSeq && vp>0){ siteSeq.setProgress(scrub); }
     vRail.style.width=(scrub*100)+'%';
     var sn=Math.min(2,Math.floor(scrub*3));
     if(sn!==curStep && vp>0){ curStep=sn; vStep.innerHTML=steps[sn]; vCount.textContent='0'+(sn+1)+' / 03'; }
